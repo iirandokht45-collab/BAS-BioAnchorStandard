@@ -1,8 +1,8 @@
 
 # BAS: Bio-Anchor Standard
-> **Alignment Note (v2.x):** This repository presents conceptual and exploratory extensions of the **Bio-Anchor Standard (BAS v2)**.  
-> - **Core Governance & Metrics Reference:** See the Zenodo publication package (auditable indicators, `ADRS`, `HGI`, `UAI`, `HRS`, `DWI`, and normative governance layers; empirical validation is ongoing).  
-> - **Experimental / Future Tracks (Non-Validated):** Wearable/biometric integration, AR/VR presence, multi-layer memory concepts, and illustrative persona names (e.g., *Omid*, *Irandokht*) are speculative research directions and are **not** yet part of a certified or empirically validated standard.
+> **Alignment Note (v2.x):This repository presents conceptual and exploratory extensions of the Bio-Anchor Standard (BAS v2).
+Core Governance & Metrics Reference: See the Zenodo publication package for the proposed governance framework, evaluation indicators (ADRS, HGI, UAI, HRS, DWI), and normative governance layers. These indicators and the framework have not yet undergone empirical validation.
+Experimental / Future Tracks (Non-Validated): Wearable/biometric integration, AR/VR presence, multi-layer memory concepts, and illustrative persona names (e.g., Omid, Irandokht) are speculative research directions and are not yet part of an empirically validated or formally certified standard
 A proposal for a human-centric AI framework based on the Bio-Anchor Standard (BAS).
 
 ## I. Strategic Charter: Bio-Anchor Standard (BAS)
